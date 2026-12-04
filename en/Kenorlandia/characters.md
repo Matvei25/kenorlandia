@@ -8,7 +8,7 @@
 - **Gender**: Boy
 - **Character**: Smart, hot-tempered, ambitious, passionate, memey, weird, swears
 - **Interests**: Politics, Garry's Mod, Le Modern MMORPG, Aerial, Age of History III, TPT, Team Fortress 2, Minecraft, Roblox, Gorilla Tag, science, programming, Tor and I2P
-- **Skills**: Python, Lua, Lisp, GDScript, C++, C, C#, Java, Bash, Git, math, music on BeepBox forks, physics, `qalc`
+- **Skills**: Python, Lua, Lisp, GDScript and Godot, C/C++, Bash, Git, Blender, math, music on BeepBox forks, physics, `qalc`
 - **Gear**: VR, computer (Windows, Debian and Kali Linux), phone with LineageOS
 - **Languages**: Russian, English, Kenorian, a bit of German
 - **Traits**: Serious, curious, technically minded, knows many funny jokes, has a car
@@ -16,7 +16,7 @@
 - **Company**: YotaState (`yotastate.kl`)
 - **Nickname**: "Meme Marmalade"
 - **Favorite color**: Orange
-- **Phone number**: +725 (555) 653 96-96 and +0 (001) 858 74-93
+- **Phone number**: +725 (555) 653 96-96, +725 (500) 505 62-53 (work) and +0 (001) 858 74-93
 
 ### Tux
 - **Surname**: Simer
@@ -202,6 +202,7 @@
 - **Gender**: Boy
 - **Character**: Serious, authoritative, toxic, swears
 - **Interests**: French fries from McDonald's
+- **Company**: TetaState (`tetastate.kl`)
 - **Traits**: Clashes with Matvey, has a UAZ
 - **Phone number**: +725 (555) 148 86-00 and +76 (888) 698 14-88
 

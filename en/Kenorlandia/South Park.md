@@ -9,7 +9,7 @@ Characters from the mountain town of South Park (Oregon, USA)
 - **Character**: Egocentric, sly, manipulative, loud, cowardly, but sometimes brilliant in his devious schemes
 - **Interests**: Money, power, fast food, manipulating people, creating his own microstates modeled on Yotagos (but without science, just partying)
 - **Skills**: Oratory, blackmail, negotiations with Combine defectors, selling information to both sides, quick adaptation to chaos
-- **Traits**: Wears a blue-and-yellow beanie with a pom-pom and a red jacket, always tries to create his own "Citizen's Defense Committee," which in reality is extortion of farmers and a Yotagos party. Dreams of becoming the leader of all of South Park and striking a deal with the Combine, but constantly fails. Despises the "nerds" from Technograd (Kenorlandia), though he envies their technology
+- **Traits**: Wears a blue-and-yellow beanie with a pom-pom and a red jacket, always tries to create his own "Citizen's Defense Committee," which in reality is extortion of farmers and a Yotagos party. Dreams of becoming the leader of all of South Park and striking a deal with the Combine, but constantly fails. Despises the "nerds" from Technograd (Kenorlandia), though he envies their technology. He has a homemade vehicle.
 - **Company**: Citizen's Defense Committee (CDC, `cartmancdc.co`)
 - **Languages**: English, Kenorian, a bit of Spanish swearing
 - **Favorite color**: Red (like his jacket)

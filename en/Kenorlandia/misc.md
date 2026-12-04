@@ -232,10 +232,6 @@ A company spun off from LumenX, dealing in cryptocurrency and founded in the UAE
 
 Website — `www.lumencxq.com`
 
-## Yota companies
-
-YotaState, YotaAgency and YotaForces, plus Moreflexium — integral parts of Yotagos, founded in 2023 just like Yotagos
-
 ## The LumenX / Club C8 financial pyramid
 
 A financial pyramid with MLM elements, positioning itself as an AI platform for crypto trading. Originally created in London (UK) and Hong Kong (SAR of China). The pyramid is sustained by deposits in cryptocurrency and by deposits of invited users, created in 2025

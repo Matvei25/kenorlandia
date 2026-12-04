@@ -1,17 +1,17 @@
-# Yotagos
+# Yotagov
 
-Matvey created his own microstate for friends called Yotagos (a large-scale kids' project, founded in 2023, means nothing to Kenorlandia) 2 km from Sochi:
+Matvey created his own microstate for friends called Yotagov (a large-scale kids' project, founded in 2023, means nothing to Kenorlandia) 2 km from Sochi:
 - **Yota Department** — the main building, called the Yotacenter, which houses:
 - - **Yotahotel** — a dormitory for friends and other neighborhood kids, several small rooms, with a basement, an attic (dance floor), a cellar (sausage gasoline), a rec room
 - - **Servers** — a server hall, located deep in the utility rooms
 - - **Lupa-and-Pupa** — a bar and snack bar
-- - **Yotaoffice** — an office, a co-working space with old phones (they run the best LineageOS software combos), VR headsets, laptops, microcontrollers; locals in Yotagos and neighborhood kids work here
+- - **Yotaoffice** — an office, a co-working space with old phones (they run the best LineageOS software combos), VR headsets, laptops, microcontrollers; locals in Yotagov and neighborhood kids work here
 - - **Utility rooms** — corridors through which you can reach every part of the Yotacenter and the secret rooms, plus four punishment cells, one of which leads to the rec room
 - **Parliament of the Yotian State** — a building made of construction materials and stone; parliamentarians work here, and the rulers settle state matters here
 - **Forces of the Yotian State** — a building called the Yotaforces, which holds weapons, firecrackers, airguns and rubber-bullet guns for the war with the GST and Turaduna; a few more neighborhood kids work there
 - **Teta Department** — a building called the Tetacenter, founded by Netur; his friends and other neighborhood kids live here, there are two punishment cells
 - **"Mirzoyan" Warehouse** — a building storing everything that didn't fit in the Yotacenter and the Tetacenter
-- **The Agency** — a building housing the Agency for Finding New Premises for Yotagos, the Candidate-Resident Agency
+- **The Agency** — a building housing the Agency for Finding New Premises for Yotagov, the Candidate-Resident Agency
 - **Pam Department** — a "building" called the Pemicenter, made of cardboard and foam insulation, roughly the same as the Yotacenter on the inside
 - **Gamma Department** — a building called the Gammacenter, made of construction materials; Tux's friends and other neighborhood kids live here, there are three punishment cells
 - **Yota-TV** — a micro-building made of construction materials; it has a server that runs TV over the shared Wi-Fi and ESP-NOW, with a chat, site `localhost:303`, also redirected to `yotastate.kl/tv-live`
@@ -30,27 +30,27 @@ Matvey created his own microstate for friends called Yotagos (a large-scale kids
 - Several structures, warehouses, factories, huts, garden beds and micro-buildings out of cardboard, construction materials, scrap metal and foam insulation
 - Houses with little apartments
 
-> Yotagos's buildings stand next to each other.
-> Yotagos is 32 km from Mazyam and 17 km from Al-Abkhaz.
+> Yotagov's buildings stand next to each other.
+> Yotagov is 32 km from Mazyam and 17 km from Al-Abkhaz.
 > The YBR launcher has a propane compressor, an igniter, a guide rail and an onboard computer. YBR range ≈ 40 km.
-> All over Yotagos there are Wi-Fi, RSSI and ESP-NOW beacons, public cameras, sirens on piezo speakers.
+> All over Yotagov there are Wi-Fi, RSSI and ESP-NOW beacons, public cameras, sirens on piezo speakers.
 > Arduino, Raspberry Pi, Orange Pi, ESP and STM play a role in the electronic devices of Matvey and Tux.
 
 Their site is `yotastate.kl`
 
-Rulers of Yotagos: Matvey (Yotacenter, Yotaism), Vika (Yotaforces and Ballists), Netur (Tetacenter, Tetaism), Masha (Agency), Sasha (Accounting), Pam (Pemicenter, Pemism), Tux (Gammacenter, Yotaism, representative of the linuxoids), Gosha (Yota-TV journalist), Krayd (Aviation), Amir (Industry), Miron (Warehouse Real Estate), Blum (representative of the jellies), Erik (CCD)
+Rulers of Yotagov: Matvey (Yotacenter, Yotaism), Vika (Yotaforces and Ballists), Netur (Tetacenter, Tetaism), Masha (Agency), Sasha (Accounting), Pam (Pemicenter, Pemism), Tux (Gammacenter, Yotaism, representative of the linuxoids), Gosha (Yota-TV journalist), Krayd (Aviation), Amir (Industry), Miron (Warehouse Real Estate), Blum (representative of the jellies), Erik (CCD)
 Population: 79 civilians, 23 soldiers, 9 reservists, 25 police officers, 26 immigrants, 25 Pemists, 16 parliamentarians, 11 rulers - 214 people
 
-> Such a large population because children flocked to Yotagos from all over Ubrega and Esto.
+> Such a large population because children flocked to Yotagov from all over Ubrega and Esto.
 
 Matvey makes money from:
 - **Servers**: He rents out computing power
 - **Yotaoffice**: Renting spots to outsiders (those not from the Yotahotel)
 - **Lupa-and-Pupa**: Delivery by Miron, Netur and Dima (they give them 30% of the money earned)
 
-Yotagos also has cars of the kind the kolbasites have, and they can fit from 3 adults or 5 children inside.
+Yotagov also has cars of the kind the kolbasites have, and they can fit from 3 adults or 5 children inside.
 
-## Flag, coat of arms and anthem of Yotagos
+## Flag, coat of arms and anthem of Yotagov
 
 Flag:
 - Orange field
@@ -65,7 +65,7 @@ Coat of arms:
 
 The anthem is absent.
 
-## Parties of Yotagos
+## Parties of Yotagov
 
 - Technocratic Yotian Party (TYP, Yotaism)
 - Party of Brotherly Communism (PBC, Tetaism)
@@ -99,14 +99,18 @@ Bits with slush, consisting of:
 - Blood
 They are very flammable, they flare up like a torch.
 
-Total insanity, huh? Sausage gasoline is kept in Yotagos's secret
+Total insanity, huh? Sausage gasoline is kept in Yotagov's secret
 
-## Ideologies of Yotagos
+## Ideologies of Yotagov
 
 - **Yotaism** — liberalism, capitalism, technocracy
 - **Tetaism** — communism, socialism, patriotism and gratitude to Netur
 - **Pemism** — the ideology of Pam's influence, gratitude to Pam, feminism, the Kuomintang, diapers - a sign of freedom
-- **Patsanism** — the ideology of the gangs operating on the territory of Yotagos, patriotism, gratitude to the leader, a dude's word - freedom
+- **Patsanism** — the ideology of the gangs operating on the territory of Yotagov, patriotism, gratitude to the leader, a dude's word - freedom
+
+## Yotian companies
+
+YotaState, TetaState, YotaAgency and YotaForces — integral parts of Yotagos, founded in 2023 just like Yotagos
 
 ## Pam's Influence and Pemism
 
@@ -179,7 +183,7 @@ An aviation unit of spherical shape, it has glazing, two engines on the sides, a
 
 ## A Special Feature
 
-In Kenorlandia there is a tradition: children and students create outposts to learn politics, science and technology, and to gain influence along the way. Yotagos is one of the most productive and wealthy outposts
+In Kenorlandia there is a tradition: children and students create outposts to learn politics, science and technology, and to gain influence along the way. Yotagov is one of the most productive and wealthy outposts
 Nearby outposts: Beryozka (near Sochi), Borland (near Sochi), Khoshberg (near Dzhubga), Tekhnograd (near Adler), Estopost (near Esto-Sadok), Kenorbob (near Kenorlig), Yokenor (near Kenorlig)
 
 ---
