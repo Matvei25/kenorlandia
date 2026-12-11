@@ -107,10 +107,10 @@ A mix of Russian, English and Arabic, written in Latin script, very simple. Bann
 - Ubreg County (Party of UTWAK): Sochi (county's capital), Tuapse, Dzhubga, Ravenholm
 - Sirius County (PSP): Adler (county's capital)
 - Esto County (LLPP): Esto-Sadok (county's capital), Bluo Stimovy, Aerou, Psebay
-- Danyo County (LLPP): Danel (county's capital), Ukratos, New Shepsi, Al-Libralia
-- Autonomous Republic of Adygea: Maykop (capital of the autonomous region), Adygeysk, Yablonovsky
+- Danyo County (LLPP): Danel (county's capital), Ukratos, New Shepsi, Al-Libralia (Al-Watan)
+- Autonomous Republic of Adygea (LLPP + autonomous): Maykop (capital of the autonomous region), Adygeysk, Yablonovsky
 - County Yovukh-City, Yott and Yeshubin-City (not under the control of LKR)
-- Mozavava County (eliminated in 2025 after Vavambik's independence)
+- Mozavava County (Al-Watan, eliminated in 2025 after Vavambik's independence)
 
 ### Areda
 - Yurt-Akalak Oblast: Yurt (capital)
