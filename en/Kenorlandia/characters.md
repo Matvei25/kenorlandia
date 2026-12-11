@@ -89,6 +89,7 @@
 - **Gender**: Boy
 - **Character**: Memey, unhinged, jokester
 - **Interests**: Garry's Mod, Half-Life, S.T.A.L.K.E.R., Fallout, Team Fortress 2, Counter Strike 2, technology
+- **Company**: YotaBank (`yotastate.kl`)
 - **Traits**: Plays games with Matvey and Klim, chubby, knows many funny jokes
 - **Phone number**: +725 (510) 658 52-68
 

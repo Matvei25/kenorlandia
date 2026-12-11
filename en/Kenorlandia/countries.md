@@ -32,10 +32,14 @@ Anthem - "My kred fi tekhnolog"
 ### Parties of Kenorlandia
 
 - Leading Liberal Progressive Party (LLPP, current, Kenorism)
-- Party of Kenorian Communism (PKC, CKR)
+- Party of Kenorian Communism (PKC)
 - Republican Party of Kenorlandia (RPK)
 - Al-Watan
 - Agrarian Kenorian Patry (AKP)
+- Democratic Union of Kenorlandia (DUK)
+- Social Democratic Party of Kenorlandia (SDPK)
+- Party of Scientific Progress (PSP)
+- Party of the United Territories, Waters and Airspaces of Kenorlandia (Party of UTWAK)
 
 ### Service phone numbers of Kenorlandia
 
@@ -76,7 +80,7 @@ A civil war is ongoing in Kenorlandia (9 months, started in 2025).
 ### Radicals
 - the Combine
 - Turaduna
-- Great Sausage Tribes (GST, don't confuse with UGST!)
+- Great Sausage Tribes (GST, a term for the kolbasit state, don't confuse with UGST!)
 
 ### Terrorists
 - IS
@@ -99,10 +103,11 @@ A mix of Russian, English and Arabic, written in Latin script, very simple. Bann
 ## Cities and small settlements
 
 ### Kenorlandia
-- Kenorlig-City County: Kenorlig (state's capital)
-- Ubreg County: Sochi (county's capital), Adler, Tuapse, Dzhubga, Ravenholm
-- Esto County: Esto-Sadok (county's capital), Bluo Stimovy, Aerou, Psebay
-- Danyo County: Danel (county's capital), Ukratos, New Shepsi, Al-Libralia
+- Kenorlig-City County (LLPP): Kenorlig (state's capital)
+- Ubreg County (Party of UTWAK): Sochi (county's capital), Tuapse, Dzhubga, Ravenholm
+- Sirius County (PSP): Adler (county's capital)
+- Esto County (LLPP): Esto-Sadok (county's capital), Bluo Stimovy, Aerou, Psebay
+- Danyo County (LLPP): Danel (county's capital), Ukratos, New Shepsi, Al-Libralia
 - Autonomous Republic of Adygea: Maykop (capital of the autonomous region), Adygeysk, Yablonovsky
 - County Yovukh-City, Yott and Yeshubin-City (not under the control of LKR)
 - Mozavava County (eliminated in 2025 after Vavambik's independence)
@@ -142,7 +147,7 @@ Mazyam (capital, south of Kenorlandia), Tyutya (South of Kenorlandia), Ariyekh (
 ### Monkekh settlements (Here are only the biggest settlements, there are more)
 Mok-Tukan (capital, north of Brazil), Ki-Ru (east of Peru), Lo-Congo (west of DR Congo), Tam-Panda (south of Mexico), Ngo-Ngo (north of Kalimantan, Indonesia), Pa-Tai (south of Thailand), Ra-Mong (north of Myanmar), Su-Lo (Philippines), Shi-Pi (Papua – New Guinea), Ja-Mbu (south of Cameroon), Ki-Tam (north of Gabon), Bo-To (east of Costa Rica), Mo-Ke (central Vietnam), U-Lu (west of Malaysia), An-Gor (south of Cambodia) and many more settlements
 
-## Linuxoid settlements (Here are only the biggest settlements, there are more)
+### Linuxoid settlements (Here are only the biggest settlements, there are more)
 Unixgrad (capital, Antarctica), Penguin Point (Antarctica), Ice Harbor (Antarctica), Penguinburg (southern Chile), The Nest (Greenland), Arctic City (northern Canada), Tux Islands (Falkland Islands), Compilatorsk (Antarctica), Bytograd (Antarctica), Icetown (Antarctica), Shelf (Antarctica), Frost Port (Iceland), Polaris (northern Finland), Penguin Hall (southern New Zealand), Icebreaker (southern Argentina), and many other settlements
 
 ## New independent states
@@ -381,6 +386,7 @@ The rest are like Kenorlandia's:
 
 - **Ideology**: Communism, dictatorship and anarchy
 - **Official languages**: Bobean Russian, Korean
+- **Religion**: Atheism (religions are strictly forbidden)
 - **Location**: the Caucasus
 - **Currency**: Bobean ruble (BRB)
 - **Country calling code**: +76 (ΧXX) XXX XX-XX
@@ -428,7 +434,7 @@ The rest are like Russia's:
 - **Location**: the Caucasus
 - **Currency**: Aredian elleije (ALJ)
 - **Country calling code**: +73 (ΧXX) XXX XX-XX
-- **Mobile operators**: MobIvrrit, Providit
+- **Mobile operators**: MobIvrrit, Providit, BubblyLink, Tri Tri
 - **ISO**: `AA`
 - **Country top-level domain**: `.aa`
 
@@ -452,6 +458,8 @@ Anthem - "Тәафу аҟаз това"
 - Party of the Arabs of the Areda Oblast (PAAO)
 - Democratic Party
 - Aredian Zionist Congress (AZC)
+- Union of Regional Development (URD)
+- Aredian Entrepreneurs' Party (AEP)
 
 ### Service phone numbers of the Aredian Republic
 

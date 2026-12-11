@@ -73,7 +73,7 @@ The market trades in:
 A station where electricity is extracted from magnets by spinning (rivers, labor or wind).
 
 ### UGST
-In some cities there are **sausage districts** — these are urban-type districts where kolbasites live, in small houses, but with restrictions: a fence, a checkpoint, autonomy like the UGST (Urban Great Sausage Tribes). The majority of sausages in the wild are in the GST (83%), the rest (17%) in the Arab districts. There are highways that lead to GST settlements/other UGSTs and often break off, replaced by roads or paths. There are ordinary not-wide roads in UGSTs. Kolbasites there use Arbsos.
+In some cities there are **sausage districts** — these are urban-type districts where kolbasites live, in small houses, but with restrictions: a fence, a checkpoint, autonomy like the UGST (Urban Great Sausage Tribes). The majority of sausages in the wild are in the GST (83%), the rest (17%) in the sausage districts. There are highways that lead to GST settlements/other UGSTs and often break off, replaced by roads or paths. There are ordinary not-wide roads in UGSTs. Kolbasites there use Arbsos.
 
 There is a domain zone: `.gst`; ISO: `GST`; phone code +018
 
