@@ -1039,7 +1039,7 @@ A mix of Russian, English and Arabic, written in Latin script, very simple. Bann
 - Sirius County (PSP): Adler (county's capital)
 - Esto County (LLPP): Esto-Sadok (county's capital), Bluo Stimovy, Aerou, Psebay
 - Danyo County (LLPP): Danel (county's capital), Ukratos, New Shepsi, Al-Libralia (Al-Watan)
-- Autonomous Republic of Adygea: Maykop (capital of the autonomous region), Adygeysk, Yablonovsky
+- Autonomous Republic of Adygea (LLPP + autonomous): Maykop (capital of the autonomous region), Adygeysk, Yablonovsky
 - County Yovukh-City, Yott and Yeshubin-City (not under the control of LKR)
 - Mozavava County (Al-Watan, eliminated in 2025 after Vavambik's independence)
 
