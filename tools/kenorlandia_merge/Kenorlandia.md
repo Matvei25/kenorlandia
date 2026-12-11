@@ -809,7 +809,7 @@ Nearby outposts: Beryozka (near Sochi), Borland (near Sochi), Khoshberg (near Dz
 - **Phone number**: +725 (502) 623 96-85
 
 ### Timur
-- **Surname**: Domasin
+- **Surname**: Shekhmatov
 - **Age**: 11 years old
 - **Gender**: Boy
 - **Character**: Memey, passionate, strong, cheerful, risky
