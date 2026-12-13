@@ -19,7 +19,7 @@
 
 Flag:
 - Blue-white-green stripes
-- 8 black stars in a row in the middle, symbolizing the counties
+- 6 black stars in a row in the middle, symbolizes elements of Kenorism
 
 Coat of arms: 
 - A radio tower

@@ -950,7 +950,7 @@ Nearby outposts: Beryozka (near Sochi), Borland (near Sochi), Khoshberg (near Dz
 
 Flag:
 - Blue-white-green stripes
-- 8 black stars in a row in the middle, symbolizing the counties
+- 6 black stars in a row in the middle, symbolizes elements of Kenorism
 
 Coat of arms: 
 - A radio tower
